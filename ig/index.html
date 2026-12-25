@@ -43,7 +43,7 @@ button{font:inherit;color:inherit;cursor:pointer;background:none;border:0}
 
 /* portada y sistemas */
 .cabeza{position:absolute;z-index:6;inset:0 0 auto;display:flex;align-items:center;justify-content:space-between;padding:18px var(--borde)}
-.marca{display:flex;align-items:center;gap:10px}.marca img{display:block;width:auto}.marca img:first-child{height:50px}.marca img+img{height:36px}
+.marca{display:flex;align-items:center;gap:10px}.marca img{display:block;width:auto}.marca img:first-child{height:84px}.marca img+img{height:60px}
 .cabeza nav{display:flex;gap:28px}.cabeza nav a{text-decoration:none;font-weight:600;min-height:44px;display:flex;align-items:center}
 @media(hover:hover){.cabeza nav a:hover{text-decoration:underline;text-underline-offset:.4em;text-decoration-thickness:2px}}
 .palco{position:relative;background:var(--fondo,var(--noche))}
@@ -92,14 +92,14 @@ button{font:inherit;color:inherit;cursor:pointer;background:none;border:0}
 @keyframes entra{from{transform:translateY(120%)}}
 @media(max-width:899px){
  .cabeza nav a:not(:last-child){display:none}
- .marca img:first-child{height:42px}.marca img+img{height:30px}
+ .marca img:first-child{height:62px}.marca img+img{height:45px}.cabeza{padding-top:12px}
  .mov .portada,.mov .sis{width:auto;right:var(--borde);translate:none}
- .mov .portada{top:88px}.mov .portada h1{font-size:clamp(38px,11.4vw,58px)}.mov .portada p{margin:14px 0 18px}
+ .mov .portada{top:96px}.mov .portada h1{font-size:clamp(38px,11.4vw,58px)}.mov .portada p{margin:14px 0 18px}
  .mov .sis{top:auto;bottom:84px}.mov .sis h2{font-size:clamp(28px,8vw,42px);margin:8px 0 12px}
  .mov .indice{left:8px;right:8px;justify-content:space-between;gap:0;bottom:14px}.indice button{padding:0 7px;font-size:15px}.indice button:after{left:7px;right:7px}
  .mov.tres #pausa{bottom:10px}
 }
-@media(max-width:899px) and (max-height:700px){.mov .portada p{font-size:16px;margin:10px 0 12px}.mov .portada h1{font-size:36px}.mov .portada .link{display:none}.mov .sis p{font-size:16px;line-height:1.4}.mov .sis h2{font-size:27px}}
+@media(max-width:899px) and (max-height:700px){.marca img:first-child{height:54px}.marca img+img{height:39px}.mov .portada p{font-size:16px;margin:10px 0 12px}.mov .portada h1{font-size:36px}.mov .portada .link{display:none}.mov .sis p{font-size:16px;line-height:1.4}.mov .sis h2{font-size:27px}}
 
 /* escena a medida: azules que se aclaran de a poco, naranja solo en detalles */
 .sis.med .nom{color:#ffc07f}.sis.med .boton{margin-top:22px}
@@ -132,7 +132,7 @@ footer{margin-top:clamp(56px,8vw,110px);font-size:15px;display:flex;flex-wrap:wr
 <section class="escena" id="sistemas">
  <div class="palco">
   <header class="cabeza">
-   <a class="marca" href="#" aria-label="LOOWAK-TECH, inicio"><img src="/web/mascota.webp" width="146" height="138" alt=""><img src="/web/letras.webp" width="348" height="96" alt=""></a>
+   <a class="marca" href="#" aria-label="LOOWAK-TECH, inicio"><img src="/web/mascota.webp" width="146" height="138" alt=""><img src="/web/letras-gris.webp" width="348" height="96" alt=""></a>
    <nav aria-label="Principal"><a href="#medida" data-ir="1">A medida</a><a href="#libreta" data-ir="5">Para colegios</a><a href="#quienes">Quiénes somos</a><a href="#hablar">Contacto</a></nav>
   </header>
   <canvas id="vivo" aria-hidden="true"></canvas>
