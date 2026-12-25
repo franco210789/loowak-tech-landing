@@ -112,13 +112,13 @@ button{font:inherit;color:inherit;cursor:pointer;background:none;border:0}
 .colegio dt{font-weight:700;font-size:clamp(21px,1.8vw,26px);letter-spacing:-.01em;line-height:1.2}.colegio dd{margin:6px 0 0;max-width:36em}
 @media(min-width:900px){.colegio{grid-template-columns:1fr 1.1fr;gap:72px}.cab{position:sticky;top:90px;align-self:start}}
 
-.quienes{padding:clamp(72px,10vw,150px) var(--borde);display:grid;gap:44px}
+.quienes{padding:clamp(72px,10vw,150px) var(--borde)}
 .quienes h2{font-size:clamp(38px,5vw,80px)}
-.quienes>div>p{font-size:19px;max-width:32em;margin-top:22px}
-.gente{display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,2.4vw,36px)}
-.gente img{width:100%;height:auto;border-radius:18px;display:block}
-.gente h3{font-size:clamp(20px,2vw,28px);line-height:1.1;margin:16px 0 6px;letter-spacing:-.01em}
-@media(min-width:900px){.quienes{grid-template-columns:1fr 1.1fr;align-items:center;gap:72px}}
+.gente{display:flex;flex-wrap:wrap;gap:22px 64px;margin:34px 0 30px}
+.gente>div{display:grid;grid-template-columns:76px auto;column-gap:16px;align-content:center}
+.gente img{grid-row:1/3;width:76px;height:76px;border-radius:50%;display:block}
+.gente h3{font-size:20px;line-height:1.15;align-self:end}.gente p{font-size:16px;align-self:start;margin-top:3px}
+.equipo{font-size:19px;max-width:34em}
 
 .hablar h2{font-size:clamp(40px,6.4vw,104px)}
 .hablar{background:#0d1830;padding:clamp(72px,10vw,150px) var(--borde) 34px}
@@ -168,11 +168,12 @@ footer{margin-top:clamp(56px,8vw,110px);font-size:15px;display:flex;flex-wrap:wr
 </section>
 
 <section class="quienes" id="quienes">
- <div><h2>Quiénes somos</h2><p>Un equipo de técnicos universitarios en programación, recibidos en la Universidad Tecnológica Nacional. Combinamos experiencia en software y en el aula.</p></div>
+ <h2>Quiénes somos</h2>
  <div class="gente">
-  <div><img src="/web/franco.webp" width="320" height="320" alt="Franco Flores Bas" loading="lazy"><h3>Franco Flores Bas</h3><p>Desarrollador Full Stack</p></div>
-  <div><img src="/web/sebastian.webp" width="320" height="320" alt="Sebastian Fontana" loading="lazy"><h3>Sebastian Fontana</h3><p>Docente de Informática</p></div>
+  <div><img src="/web/franco.webp" width="320" height="320" alt="" loading="lazy"><h3>Franco Flores Bas</h3><p>Desarrollador Full Stack</p></div>
+  <div><img src="/web/sebastian.webp" width="320" height="320" alt="" loading="lazy"><h3>Sebastian Fontana</h3><p>Docente de Informática</p></div>
  </div>
+ <p class="equipo">Un equipo de técnicos universitarios en programación, recibidos en la Universidad Tecnológica Nacional. Combinamos experiencia en software y en el aula.</p>
 </section>
 
 <section class="hablar" id="hablar">
