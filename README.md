@@ -1,11 +1,11 @@
 # LOOWAK-TECH · Landing
 
-Página de presentación de **LOOWAK-TECH**, con sus dos productos: **Libreta Virtual** y el **Sistema de Horarios**.
+Página de presentación de **LOOWAK-TECH**, con el desarrollo a medida y sus dos productos: **Libreta Virtual** y el **Sistema de Horarios**.
 
-Es un sitio estático: un solo `index.html` con el CSS y el JS incluidos. No necesita build ni dependencias.
+Es un sitio estático: `index.html` con el CSS y el JS incluidos, más la carpeta `web/` con las imágenes, la tipografía y la compu 3D. No necesita build ni dependencias.
 
 ## Ver en local
-Abrí `index.html` en el navegador.
+Corré `python3 -m http.server` en la carpeta y abrí `http://localhost:8000` (el 3D no carga abriendo el archivo directo).
 
 ## Pendientes antes de publicar
 - [ ] Mail y WhatsApp reales en la sección de contacto
